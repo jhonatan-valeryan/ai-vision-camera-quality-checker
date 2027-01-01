@@ -1,4 +1,4 @@
-# AI Vision Camera Quality Checker
+# AI Vision Cable Quality Checker
 
 Internship project. A computer vision system that checks the wires and connector housing of cable assemblies. This page is a summary only: client details, images, dataset and code are not included.
 

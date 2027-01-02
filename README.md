@@ -1,6 +1,6 @@
 # AI Vision Cable Quality Checker
 
-Internship project. A computer vision system that checks the wires and connector housing of cable assemblies. This repository contains the project summary and technical documentation. Client details, the dataset and the core are not included
+Internship project. A computer vision system that checks the wires and connector housing of cable assemblies. This repository contains the project summary and technical documentation. Client details, the dataset and the code are not included
 
 ## What it does
 A USB camera captures the cable. An AI model finds each wire and the connector housing. The application puts the wire colours in order and compares them with the stored specification.
